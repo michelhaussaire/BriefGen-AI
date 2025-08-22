@@ -1,0 +1,32 @@
+{
+  "name": "briefgen-ai-backend",
+  "version": "1.0.0",
+  "description": "Backend API for BriefGen AI - PDF analysis service",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.1.0",
+    "@langchain/google-genai": "^0.0.11",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "langchain": "^0.1.0",
+    "multer": "^1.4.5-lts.1",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": [
+    "ai",
+    "pdf",
+    "analysis",
+    "langchain",
+    "express"
+  ],
+  "author": "BriefGen AI Team",
+  "license": "MIT"
+}
